@@ -1,10 +1,12 @@
+from pathlib import Path
 import re
 import chromadb
 import numpy as np
 from themen import DETAILS, FRAGE_TEXTE, THEMEN, OFFENE_FRAGEN
 
 MODELL = "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
-DB_PFAD, SAMMLUNG = ".chroma_db", "hsd_module"
+DB_PFAD = str(Path(__file__).resolve().parent / ".chroma_db")
+SAMMLUNG = "hsd_module"
 ANTWORTEN = {"Ja": 1.0, "Eher ja": 0.5, "Weiß nicht": 0.0, "Eher nein": -0.5, "Nein": -1.0}
 MIN_FRAGEN, MAX_FRAGEN, BETA, GAMMA = 8, 12, 1.0, 0.5
 TRENNER = re.compile(r"[,.;!?\n]|\baber\b|\bund\b|\bsondern\b|\boder\b", re.I)
