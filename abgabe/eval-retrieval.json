@@ -1,0 +1,69 @@
+{
+  "hinweis": "Explorative, von der Projektseite erstellte Fälle. Erwartete Dokumente sind keine fachlich vollständig annotierte Goldmenge; nicht repräsentativ.",
+  "abschluss": "Bachelor",
+  "limit_dokumente": 4,
+  "faelle": [
+    {
+      "id": "produktentwicklung",
+      "frage": "Ich mag Mathematik und möchte technische Produkte selbst entwickeln und erfinden.",
+      "erwartet": "HSD_Studiengangflyer_bpe.pdf",
+      "quellen": [
+        "HSD_Studiengangflyer_bpe.pdf",
+        "HSD_Studiengangflyer_beit_praxisintegriert.pdf",
+        "HSD_Studiengangflyer_bmi.pdf",
+        "HSD_Studiengangflyer_beit.pdf"
+      ],
+      "treffer": true
+    },
+    {
+      "id": "elektrotechnik",
+      "frage": "Mich interessieren elektrische Schaltungen, Sensoren und Elektronik.",
+      "erwartet": "HSD_Studiengangflyer_beit.pdf",
+      "quellen": [
+        "HSD_Studiengangflyer_beit.pdf",
+        "HSD_Studiengangflyer_beit_praxisintegriert.pdf",
+        "HSD_Studiengangflyer_bwi.pdf",
+        "HSD_Studiengangflyer_bpe.pdf"
+      ],
+      "treffer": true
+    },
+    {
+      "id": "medieninformatik",
+      "frage": "Ich möchte Software programmieren und digitale Medien gestalten.",
+      "erwartet": "HSD_Studiengangflyer_bmi.pdf",
+      "quellen": [
+        "HSD_Studiengangflyer_bmt.pdf",
+        "HSD_Studiengangflyer_bmi.pdf",
+        "HSD_Studiengangflyer_bkm.pdf",
+        "HSD_Studiengangflyer_bakd.pdf"
+      ],
+      "treffer": true
+    },
+    {
+      "id": "kindheit",
+      "frage": "Ich möchte mit Kindern und Familien arbeiten und mich mit Erziehung beschäftigen.",
+      "erwartet": "HSD_Studiengangflyer_bapkf.pdf",
+      "quellen": [
+        "HSD_Studiengangflyer_bapkf.pdf",
+        "HSD_Studiengangflyer_bakd.pdf",
+        "HSD_Studiengangflyer_basasp.pdf",
+        "HSD_Studiengangflyer_bba.pdf"
+      ],
+      "treffer": true
+    },
+    {
+      "id": "umwelt",
+      "frage": "Mich interessieren Klimaschutz und nachhaltige technische Verfahren.",
+      "erwartet": "HSD_Studiengangflyer_buvt.pdf",
+      "quellen": [
+        "HSD_Studiengangflyer_buvt.pdf",
+        "HSD_Studiengangflyer_heat.pdf",
+        "HSD_Studiengangflyer_beu.pdf",
+        "HSD_Studiengangflyer_beit_praxisintegriert.pdf"
+      ],
+      "treffer": true
+    }
+  ],
+  "treffer": 5,
+  "anzahl": 5
+}

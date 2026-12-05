@@ -33,6 +33,8 @@ class Modul:
     studiengang: str
     titel: str
     inhalt: str
+    quelle: str = ""
+    seite: int = 0
 
 
 def lade_pdf(pfad: Path) -> list[Modul]:
@@ -46,13 +48,15 @@ def lade_pdf(pfad: Path) -> list[Modul]:
     seiten = [[z for z in s if z.lower() not in kopf_fuss] for s in seiten]
     texte = {}  # Modultitel -> gesamter Text des Moduls
     aktuell = None
-    for zeilen in seiten:
+    erste_seite = {}
+    for seitenzahl, zeilen in enumerate(seiten, 1):
         for zeile in zeilen[:10]:  # Überschrift steht oben auf der Seite
             if re.search(r"\.{4,}", zeile):  # Inhaltsverzeichnis ("Titel ........ 12")
                 continue
             treffer = MODUL_KOPF.search(zeile)
             if treffer:
                 aktuell = treffer["titel"].split(": ")[-1].strip()  # "Digital Health: X" -> "X"
+                erste_seite.setdefault(aktuell, seitenzahl)
                 break
         if aktuell:
             texte[aktuell] = texte.get(aktuell, "") + "\n" + "\n".join(zeilen)
@@ -63,7 +67,7 @@ def lade_pdf(pfad: Path) -> list[Modul]:
         treffer = INHALT.search(text) or LERNZIELE.search(text)
         inhalt = re.sub(r"\s+", " ", treffer["text"]).strip() if treffer else ""
         inhalt = re.sub(r"(\w)- (?=[a-zäöüß])", r"\1", inhalt)  # Silbentrennung "Infor- matik" -> "Informatik"
-        module.append(Modul(NAMEN.get(pfad.stem, pfad.stem), titel, inhalt[:500]))
+        module.append(Modul(NAMEN.get(pfad.stem, pfad.stem), titel, inhalt[:500], pfad.name, erste_seite[titel]))
     return module
 
 
