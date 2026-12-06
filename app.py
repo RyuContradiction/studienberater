@@ -1,5 +1,5 @@
 import streamlit as st
-from finder import MAX_FRAGEN, Finder, ohne_codes
+from finder import MAX_FRAGEN, Finder
 from beratung import gespraechsphase, modul_kontext, naechste_nachricht, studiengaenge_gewuenscht, moechte_beenden, braucht_handbuch, orientierung_noetig
 from flyer import FLYER_SAMMLUNG, flyer_kontext
 from katalog import PROGRAMME, genannte_programme

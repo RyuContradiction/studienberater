@@ -131,7 +131,7 @@ class Finder:
             name = next((n for n in OFFENE_FRAGEN if n not in asked_open), None)
             if name:
                 return f"offen|{name}", OFFENE_FRAGEN[name], "text", ""
-        if open_topics and (len(topics) < 4 or (closed % 3 == 0 and open_topics)):
+        if open_topics and (len(topics) < 4 or closed % 3 == 0):
             topic = open_topics[0]
             return f"thema|{topic}", f"Interessierst du dich dafür, {FRAGE_TEXTE[topic]}?", "buttons", ""
         for topic, value in sorted(topics.items(), key=lambda x: x[1], reverse=True):
