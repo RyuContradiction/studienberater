@@ -3,77 +3,85 @@ from collections import Counter
 from dataclasses import dataclass
 from pathlib import Path
 from pypdf import PdfReader
+
 DATEN_ORDNER = Path(__file__).parent / "data"
-NAMEN = {
-    "BMI": "Medieninformatik (B.Sc.)",
-    "BMT(Medientechnik)": "Medientechnik (B.Eng.)",
-    "BTB(Bild_und_Ton)": "Ton und Bild (B.Eng.)",
-    "DAISY": "Data Science, AI und Intelligente Systeme (B.Sc.)",
-}
-MODUL_KOPF = re.compile(
-    r"\b(?:[A-Z]{1,4}\s?\d{1,2}(?:\.\d{1,2})?\s*[:–-]|Modul\s+\d{1,2}(?:\.\d{1,2})?\s*:|PF\s?\d\.\d{1,2})"
-    r"\s+(?P<titel>.{3,100})$"
-)
+FLYER_ORDNER = Path(__file__).parent / "datensammlung" / "flyer"
+def normalisiere_studiengang(datei):
+    return re.sub(r"_(?:Modulhandbuch|Flyer)(?:_.*)?$", "", Path(datei).stem).strip()
 
-def _abschnitt(ueberschrift: str) -> re.Pattern:
-    return re.compile(
-        rf"^(?:\d\s+)?(?:{ueberschrift})\W*(?P<text>.{{30,}}?)(?=Literatur|Lehr\s?und\s?Lernformen|Lehrformen|Prüfungsform|\Z)",
-        re.S | re.M,
-    )
-INHALT = _abschnitt("Lehrinhalte|Inhalte")
-LERNZIELE = _abschnitt("Lernergebnisse|Lernziele")
-UNWICHTIG = re.compile(
-    r"\b(?:Bachelorarbeit|Abschlussarbeit|Abschlusssemester|Externes Semester|Praxis(?:semester|phase)?)\b",
-    re.I,
-)
+WERBUNG = re.compile(r"\b(?:welt verändern|zukunft gestalten|teil von systemen sein|spannende perspektiven|vielfältige karrierechancen|zukunftsweisend|traumjob)\b", re.I)
 
+MODUL_KOPF = re.compile(r"\b(?:[A-Z]{1,4}\s?\d{1,2}(?:\.\d{1,2})?\s*[:–-]|Modul\s+\d{1,2}(?:\.\d{1,2})?\s*:|PF\s?\d\.\d{1,2})\s+(?P<titel>.{3,100})$")
+UNWICHTIG = re.compile(r"\b(?:Bachelorarbeit|Abschlussarbeit|Abschlusssemester|Externes Semester|Praxis(?:semester|phase)?)\b", re.I)
 
 @dataclass
 class Modul:
     studiengang: str
     titel: str
     inhalt: str
+    quelle: str = "Modulhandbuch"
 
+def _seiten(pfad):
+    pages = [[z.strip() for z in (p.extract_text() or "").splitlines() if z.strip()] for p in PdfReader(pfad).pages]
+    rand = Counter(z.lower() for s in pages for z in s[:3] + s[-3:])
+    limit = max(2, (len(pages) + 1) // 2)
+    wiederholt = {z for z, n in rand.items() if n >= limit} | {str(n) for n in range(1, len(pages) + 1)}
+    return [[z for z in s if z.lower() not in wiederholt] for s in pages]
 
-def lade_pdf(pfad: Path) -> list[Modul]:
-    seiten = [
-        [z.strip() for z in (seite.extract_text() or "").splitlines() if z.strip()]
-        for seite in PdfReader(pfad).pages
-    ]
-    randzeilen = Counter(z.lower() for s in seiten for z in s[:3] + s[-3:])
-    schwelle = max(2, (len(seiten) + 1) // 2)
-    kopf_fuss = {z for z, n in randzeilen.items() if n >= schwelle} | {str(n) for n in range(1, len(seiten) + 1)}
-    seiten = [[z for z in s if z.lower() not in kopf_fuss] for s in seiten]
-    texte = {}  # Modultitel -> gesamter Text des Moduls
-    aktuell = None
-    for zeilen in seiten:
-        for zeile in zeilen[:10]:  # Überschrift steht oben auf der Seite
-            if re.search(r"\.{4,}", zeile):  # Inhaltsverzeichnis ("Titel ........ 12")
+def lade_pdf(pfad):
+    texte, aktuell = {}, None
+    for seite in _seiten(pfad):
+        for zeile in seite[:10]:
+            if re.search(r"\.{4,}", zeile):
                 continue
             treffer = MODUL_KOPF.search(zeile)
             if treffer:
-                aktuell = treffer["titel"].split(": ")[-1].strip()  # "Digital Health: X" -> "X"
+                aktuell = treffer["titel"].split(": ")[-1].strip()
                 break
         if aktuell:
-            texte[aktuell] = texte.get(aktuell, "") + "\n" + "\n".join(zeilen)
+            texte[aktuell] = texte.get(aktuell, "") + "\n" + "\n".join(seite)
     module = []
     for titel, text in texte.items():
         if UNWICHTIG.search(titel):
             continue
-        treffer = INHALT.search(text) or LERNZIELE.search(text)
-        inhalt = re.sub(r"\s+", " ", treffer["text"]).strip() if treffer else ""
-        inhalt = re.sub(r"(\w)- (?=[a-zäöüß])", r"\1", inhalt)  # Silbentrennung "Infor- matik" -> "Informatik"
-        module.append(Modul(NAMEN.get(pfad.stem, pfad.stem), titel, inhalt[:500]))
+        muster = re.compile(r"^(?:\d\s+)?(?:Lehrinhalte|Inhalte)\W*(?P<text>.{30,}?)(?=Literatur|Lehr\s?und\s?Lernformen|Lehrformen|Prüfungsform|\Z)", re.S | re.M)
+        ziele = re.compile(r"^(?:\d\s+)?(?:Lernergebnisse|Lernziele)\W*(?P<text>.{30,}?)(?=Literatur|Lehr\s?und\s?Lernformen|Lehrformen|Prüfungsform|\Z)", re.S | re.M)
+        found = muster.search(text) or ziele.search(text)
+        inhalt = re.sub(r"\s+", " ", found["text"]).strip() if found else ""
+        inhalt = re.sub(r"(\w)- (?=[a-zäöüß])", r"\1", inhalt)
+        if len(inhalt) < 30:
+            continue
+        studiengang = normalisiere_studiengang(pfad.name)
+        if studiengang:
+            module.append(Modul(studiengang, titel, inhalt[:500]))
     return module
 
+def lade_alle_module():
+    return [m for p in sorted(DATEN_ORDNER.glob("*_Modulhandbuch*.pdf")) for m in lade_pdf(p)]
 
-def lade_alle_module() -> list[Modul]:
-    module = []
-    for pfad in sorted(DATEN_ORDNER.glob("*.pdf")):
-        module.extend(lade_pdf(pfad))
-    return module
-if __name__ == "__main__":
-    alle = lade_alle_module()
-    for name in sorted({m.studiengang for m in alle}):
-        print(f"{name}: {sum(m.studiengang == name for m in alle)} Module")
-    print("\nBeispiel:", alle[0])
+def lade_alle_flyer():
+    flyer = []
+    for pfad in sorted(FLYER_ORDNER.glob("*_Flyer*.pdf")):
+        if "infoblatt" in pfad.stem.lower():
+            continue
+        name = normalisiere_studiengang(pfad.name)
+        if not name:
+            continue
+        seiten = _seiten(pfad)
+        text = re.sub(r"\s+", " ", " ".join(z for s in seiten for z in s)).strip()
+        saetze = re.split(r"(?<=[.!?])\s+", text)
+        text = " ".join(z for z in saetze if len(z) >= 25 and not WERBUNG.search(z))
+        if len(text) < 30:
+            continue
+        start = 0
+        while start < len(text):
+            ende = min(start + 500, len(text))
+            if ende < len(text) and " " in text[start:ende]:
+                ende = text.rfind(" ", start, ende)
+            teil = text[start:ende].strip()
+            if len(teil) >= 30:
+                flyer.append(Modul(name, name, teil, "Flyer"))
+            if ende >= len(text):
+                break
+            start = max(start + 1, ende - 60)
+    return flyer

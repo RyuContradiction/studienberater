@@ -1,34 +1,25 @@
 # HSD Studiengang-Akinator
 
-Die App gleicht Interessen mit den Studiengängen aus vier HSD-Modulhandbüchern ab. Sie startet mit einer offenen Interessenfrage, fragt danach breit und vertieft positiv bewertete Themen. Fragen sind alltagsnah und fragen nach Interesse oder Tätigkeiten, nicht nach der Wichtigkeit eines Fachbegriffs.
+Nach einer festen Einstiegsfrage formuliert Ollama die Folgefragen neu aus dem bisherigen Dialog und passenden Studieninhalten. Drei ergänzende offene Fragen zu Erfahrung, Abneigung und Berufsvorstellung bleiben fest vorgegeben.
 
 ## Starten
 
-```bash
+\`\`\`bash
 pip install -r requirements.txt
 python build_db.py
 ollama pull llama3
 ollama serve
 streamlit run app.py
-```
+\`\`\`
 
-`build_db.py` bereinigt wiederkehrende Kopf- und Fußzeilen, erkennt einzelne Module und schließt Praxis- und Abschlusssemester aus. Wahlpflicht- und Wahlmodule bleiben enthalten. Titel und Lehrinhalte werden mit `sentence-transformers` eingebettet und zusammen mit Metadaten in ChromaDB gespeichert. Nach Änderungen an PDFs oder Loader die Datenbank neu aufbauen.
+Der lokale ChromaDB-Index enthält zwei Collections. Die Folgefragen-Suche fragt zuerst die kompakten Studiengang-Flyer ab. Nur wenn dort kein passender Treffer gefunden wird, greift sie auf die Modulhandbücher zurück. Diese bleiben die fachliche Basis der Ergebnisrangfolge. Nach Änderungen an PDFs oder Loader muss die Datenbank neu aufgebaut werden.
 
-## Ablauf
-
-1. Die erste Frage ist offen. Nach vier breiten Fragen und anschließend etwa alle drei Antworten kommen zusätzliche, unterschiedliche Freitextfragen zu Erfahrungen, Abneigungen und Berufswünschen. Jede Textfrage zeigt nur ein Textfeld.
-2. Breite Themen beginnen mit Mathematik und digitaler Sicherheit. Die Fragen dazu kommen aus dem Code und werden höchstens einmal gestellt.
-3. Nur positiv bewertete Themen werden vertieft. Detailfragen kommen aus alltagsnahen Interessen und Tätigkeiten; jedes Detail wird höchstens einmal gefragt.
-4. Ja/Nein-Fragen zeigen nur die fünf Akinator-Buttons. Ollama entscheidet keine Fragen. Es kann am Ende mit einem `SystemMessage` einen einfachen Satz zu einem passenden Handbuchmodul erklären.
-5. Rocchio-Profil und zentrierte Moduldaten ergeben unabhängige Übereinstimmungswerte pro Studiengang; es gibt kein Softmax. Bei klarem Favoriten endet die Runde automatisch, spätestens nach 12 Fragen oder auf Wunsch früher.
-
-Ist Ollama nicht erreichbar, bleibt das Ranking funktionsfähig; nur die optionale Modulerklärung am Ende fehlt.
+Ollama formuliert die Fragen aus Dialog und Fundstellen. Python prüft Wiederholungen und berechnet Profil und Rangfolge. Likes wirken positiv, Abneigungen und Verneinungen negativ. Jede Frage zeigt nur ein Antwortformat. Ergebnisse erscheinen spätestens nach zwölf Antworten; Fit-Werte sind unabhängig und werden nicht auf 100 Prozent summiert. Wenn Ollama nicht erreichbar ist, zeigt die App einen Hinweis und lässt das vorzeitige Ergebnis weiterhin zu.
 
 ## Dateien
 
-- `loader.py`: Kopf- und Fußzeilenbereinigung und Modulerkennung.
-- `build_db.py`: Embeddings erstellen und ChromaDB aufbauen.
-- `themen.py`: breite Themenfelder samt Beschreibungen.
-- `finder.py`: Themenbreite, Trichterlogik, Profile und Ranking.
-- `app.py`: Streamlit-Oberfläche.
-- `test_finder.py`: kleine Regressionstests.
+- \`loader.py\`: PDF-Text bereinigen, Module und Flyer-Chunks laden.
+- \`build_db.py\`: getrennte Flyer- und Modulhandbuch-Indizes erstellen.
+- \`themen.py\`: Einstiegsfrage und drei feste Freitextfragen.
+- \`finder.py\`: Retrieval, Ollama-Fragen, Profil und Ranking.
+- \`app.py\`: Streamlit-Oberfläche.
