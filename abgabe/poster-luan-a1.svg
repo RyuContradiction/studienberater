@@ -1,0 +1,366 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="2383.9344pt" height="1683.7776pt" viewBox="0 0 2383.9344 1683.7776" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-06T21:48:37.238950</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 1683.7776 
+L 2383.9344 1683.7776 
+L 2383.9344 0 
+L 0 0 
+z
+" style="fill: #f6f9fa"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 0 277.823304 
+L 2383.9344 277.823304 
+L 2383.9344 -0 
+L 0 -0 
+z
+" clip-path="url(#p4166aaa00f)" style="fill: #112942; stroke: #112942; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 73.901966 1565.913168 
+L 755.707205 1565.913168 
+Q 779.546549 1565.913168 779.546549 1549.075392 
+L 779.546549 340.123075 
+Q 779.546549 323.285299 755.707205 323.285299 
+L 73.901966 323.285299 
+Q 50.062622 323.285299 50.062622 340.123075 
+L 50.062622 1549.075392 
+Q 50.062622 1565.913168 73.901966 1565.913168 
+z
+" clip-path="url(#p4166aaa00f)" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 836.760974 1565.913168 
+L 1518.566213 1565.913168 
+Q 1542.405557 1565.913168 1542.405557 1549.075392 
+L 1542.405557 340.123075 
+Q 1542.405557 323.285299 1518.566213 323.285299 
+L 836.760974 323.285299 
+Q 812.92163 323.285299 812.92163 340.123075 
+L 812.92163 1549.075392 
+Q 812.92163 1565.913168 836.760974 1565.913168 
+z
+" clip-path="url(#p4166aaa00f)" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 1599.619982 1565.913168 
+L 2281.425221 1565.913168 
+Q 2305.264565 1565.913168 2305.264565 1549.075392 
+L 2305.264565 340.123075 
+Q 2305.264565 323.285299 2281.425221 323.285299 
+L 1599.619982 323.285299 
+Q 1575.780638 323.285299 1575.780638 340.123075 
+L 1575.780638 1549.075392 
+Q 1575.780638 1565.913168 1599.619982 1565.913168 
+z
+" clip-path="url(#p4166aaa00f)" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 114.428851 1158.438989 
+L 712.796386 1158.438989 
+Q 736.63573 1158.438989 736.63573 1141.601213 
+L 736.63573 963.120787 
+Q 736.63573 946.283011 712.796386 946.283011 
+L 114.428851 946.283011 
+Q 90.589507 946.283011 90.589507 963.120787 
+L 90.589507 1141.601213 
+Q 90.589507 1158.438989 114.428851 1158.438989 
+z
+" clip-path="url(#p4166aaa00f)" style="fill: #e7f2f1"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 874.903925 616.262602 
+L 1473.271459 616.262602 
+Q 1497.110803 616.262602 1497.110803 599.424826 
+L 1497.110803 459.671285 
+Q 1497.110803 442.833509 1473.271459 442.833509 
+L 874.903925 442.833509 
+Q 851.064581 442.833509 851.064581 459.671285 
+L 851.064581 599.424826 
+Q 851.064581 616.262602 874.903925 616.262602 
+z
+" clip-path="url(#p4166aaa00f)" style="fill: #edf6f5"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 874.903925 794.743027 
+L 1473.271459 794.743027 
+Q 1497.110803 794.743027 1497.110803 777.905251 
+L 1497.110803 638.15171 
+Q 1497.110803 621.313934 1473.271459 621.313934 
+L 874.903925 621.313934 
+Q 851.064581 621.313934 851.064581 638.15171 
+L 851.064581 777.905251 
+Q 851.064581 794.743027 874.903925 794.743027 
+z
+" clip-path="url(#p4166aaa00f)" style="fill: #edf6f5"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 874.903925 973.223453 
+L 1473.271459 973.223453 
+Q 1497.110803 973.223453 1497.110803 956.385677 
+L 1497.110803 816.632136 
+Q 1497.110803 799.79436 1473.271459 799.79436 
+L 874.903925 799.79436 
+Q 851.064581 799.79436 851.064581 816.632136 
+L 851.064581 956.385677 
+Q 851.064581 973.223453 874.903925 973.223453 
+z
+" clip-path="url(#p4166aaa00f)" style="fill: #edf6f5"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 874.903925 1151.703878 
+L 1473.271459 1151.703878 
+Q 1497.110803 1151.703878 1497.110803 1134.866102 
+L 1497.110803 995.112562 
+Q 1497.110803 978.274786 1473.271459 978.274786 
+L 874.903925 978.274786 
+Q 851.064581 978.274786 851.064581 995.112562 
+L 851.064581 1134.866102 
+Q 851.064581 1151.703878 874.903925 1151.703878 
+z
+" clip-path="url(#p4166aaa00f)" style="fill: #edf6f5"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 1640.146867 612.895046 
+L 2236.130467 612.895046 
+Q 2259.969811 612.895046 2259.969811 596.05727 
+L 2259.969811 516.919723 
+Q 2259.969811 500.081947 2236.130467 500.081947 
+L 1640.146867 500.081947 
+Q 1616.307523 500.081947 1616.307523 516.919723 
+L 1616.307523 596.05727 
+Q 1616.307523 612.895046 1640.146867 612.895046 
+z
+" clip-path="url(#p4166aaa00f)" style="fill: #e7f2f1"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 1640.146867 971.539675 
+L 2236.130467 971.539675 
+Q 2259.969811 971.539675 2259.969811 954.701899 
+L 2259.969811 867.145464 
+Q 2259.969811 850.307688 2236.130467 850.307688 
+L 1640.146867 850.307688 
+Q 1616.307523 850.307688 1616.307523 867.145464 
+L 1616.307523 954.701899 
+Q 1616.307523 971.539675 1640.146867 971.539675 
+z
+" clip-path="url(#p4166aaa00f)" style="fill: #e7f2f1"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 102.509179 429.363288 
+L 765.242942 429.363288 
+" clip-path="url(#p4166aaa00f)" style="fill: none; stroke: #bfdbd9; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 865.368187 429.363288 
+L 1528.10195 429.363288 
+" clip-path="url(#p4166aaa00f)" style="fill: none; stroke: #bfdbd9; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 1628.227195 429.363288 
+L 2290.960958 429.363288 
+" clip-path="url(#p4166aaa00f)" style="fill: none; stroke: #bfdbd9; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 83.437704 1587.802277 
+L 2300.496696 1587.802277 
+" clip-path="url(#p4166aaa00f)" style="fill: none; stroke: #bcd3d2; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #a8dcd8" x="83.437704" y="53.666857" transform="rotate(-0 83.437704 53.666857)">KI-CON 2027  ·  ADVANCES IN INTELLIGENT SYSTEMS</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 42px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #ffffff" x="83.437704" y="151.39911" transform="rotate(-0 83.437704 151.39911)">HSD STUDY-FINDER 2.0</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 24px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #d6f1ef" x="83.437704" y="229.927145" transform="rotate(-0 83.437704 229.927145)">Adaptiver Studiengangs-Akinator mit semantischen Modul-Embeddings</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 17px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #e1eeee" x="83.437704" y="275.534094" transform="rotate(-0 83.437704 275.534094)">Luan Jasari &amp; Michael Adzase  ·  Hochschule Düsseldorf</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #a8dcd8" x="2114.549813" y="51.76285" transform="rotate(-0 2114.549813 51.76285)">PROJEKT-REPOSITORY</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 18px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #007f83" x="102.509179" y="389.132791" transform="rotate(-0 102.509179 389.132791)">01</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 26px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #112942" x="178.79508" y="392.393333" transform="rotate(-0 178.79508 392.393333)">PROBLEM &amp; ZIEL</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 21px; font-family: 'DejaVu Sans'; fill: #203447" transform="translate(102.509179 483.008527)">Studieninteressierte müssen eigene, oft</text>
+    <text style="font-size: 21px; font-family: 'DejaVu Sans'; fill: #203447" transform="translate(102.509179 511.358528)">unklare Interessen mit umfangreichen</text>
+    <text style="font-size: 21px; font-family: 'DejaVu Sans'; fill: #203447" transform="translate(102.509179 539.708527)">Modulhandbüchern abgleichen.</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #007f83" x="102.509179" y="638.582478" transform="rotate(-0 102.509179 638.582478)">HERAUSFORDERUNGEN</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 19px; font-family: 'DejaVu Sans'; fill: #203447" transform="translate(102.509179 691.578853)">•  Fachsprache und ähnliche Grundlagen</text>
+    <text style="font-size: 19px; font-family: 'DejaVu Sans'; fill: #203447" transform="translate(102.509179 717.228853)">   erschweren den Vergleich.</text>
+    <text style="font-size: 19px; font-family: 'DejaVu Sans'; fill: #203447" transform="translate(102.509179 737.63604)"/>
+    <text style="font-size: 19px; font-family: 'DejaVu Sans'; fill: #203447" transform="translate(102.509179 768.528852)">•  Freitext kann Wünsche und Abneigungen</text>
+    <text style="font-size: 19px; font-family: 'DejaVu Sans'; fill: #203447" transform="translate(102.509179 796.019477)">   ausdrücken – auch indirekt.</text>
+    <text style="font-size: 19px; font-family: 'DejaVu Sans'; fill: #203447" transform="translate(102.509179 814.58604)"/>
+    <text style="font-size: 19px; font-family: 'DejaVu Sans'; fill: #203447" transform="translate(102.509179 845.478853)">•  Ein generiertes Ergebnis allein erklärt</text>
+    <text style="font-size: 19px; font-family: 'DejaVu Sans'; fill: #203447" transform="translate(102.509179 871.128852)">   nicht, wie eine Empfehlung entsteht.</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #007f83" x="135.884261" y="995.543329" transform="rotate(-0 135.884261 995.543329)">FORSCHUNGSFRAGE</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 19px; font-family: 'DejaVu Sans'; fill: #112942" transform="translate(135.884261 1053.747884)">Wie lassen sich Interessen schrittweise</text>
+    <text style="font-weight: 700; font-size: 19px; font-family: 'DejaVu Sans'; fill: #112942" transform="translate(135.884261 1077.48304)">mit Studieninhalten vergleichen und</text>
+    <text style="font-weight: 700; font-size: 19px; font-family: 'DejaVu Sans'; fill: #112942" transform="translate(135.884261 1103.13304)">als Ranking nachvollziehbar darstellen?</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #007f83" x="102.509179" y="1244.742414" transform="rotate(-0 102.509179 1244.742414)">FOKUS DES POSTERS</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 19px; font-family: 'DejaVu Sans'; fill: #203447" transform="translate(102.509179 1301.263191)">Medieninformatik · Medientechnik</text>
+    <text style="font-size: 19px; font-family: 'DejaVu Sans'; fill: #203447" transform="translate(102.509179 1326.913191)">Ton und Bild · Data Science &amp; AI</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #536a78" transform="translate(102.509179 1419.351741)">Der aktuelle Loader verarbeitet auch</text>
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #536a78" transform="translate(102.509179 1439.401741)">weitere passende Dokumentdateien.</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 18px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #007f83" x="865.368187" y="389.132791" transform="rotate(-0 865.368187 389.132791)">02</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 26px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #112942" x="941.654088" y="392.393333" transform="rotate(-0 941.654088 392.393333)">SO FUNKTIONIERT ES</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 24px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #007f83" x="891.591466" y="501.457811" transform="rotate(-0 891.591466 501.457811)">1</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #112942" x="958.341629" y="490.410049" transform="rotate(-0 958.341629 490.410049)">DOKUMENTE</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #203447" transform="translate(958.341629 535.502278)">PDF-Texte bereinigen; Modultexte</text>
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #203447" transform="translate(958.341629 557.102278)">und Flyer getrennt indexieren.</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 24px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #007f83" x="891.591466" y="680.095736" transform="rotate(-0 891.591466 680.095736)">2</text>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #112942" x="958.341629" y="668.890474" transform="rotate(-0 958.341629 668.890474)">EMBEDDINGS</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #203447" transform="translate(958.341629 713.982704)">Mehrsprachiges MiniLM bildet Texte</text>
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #203447" transform="translate(958.341629 735.582704)">als Vektoren ab; ChromaDB speichert sie.</text>
+   </g>
+   <g id="text_24">
+    <text style="font-weight: 700; font-size: 24px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #007f83" x="891.591466" y="858.405537" transform="rotate(-0 891.591466 858.405537)">3</text>
+   </g>
+   <g id="text_25">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #112942" x="958.341629" y="847.3709" transform="rotate(-0 958.341629 847.3709)">DIALOG</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #203447" transform="translate(958.341629 892.46313)">Ollama formuliert Folgefragen aus</text>
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #203447" transform="translate(958.341629 914.06313)">Verlauf und abgerufenen Auszügen.</text>
+   </g>
+   <g id="text_27">
+    <text style="font-weight: 700; font-size: 24px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #007f83" x="891.591466" y="1036.899088" transform="rotate(-0 891.591466 1036.899088)">4</text>
+   </g>
+   <g id="text_28">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #112942" x="958.341629" y="1025.851326" transform="rotate(-0 958.341629 1025.851326)">RANKING</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #203447" transform="translate(958.341629 1070.943555)">Antwortsignale bilden ein Profil;</text>
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #203447" transform="translate(958.341629 1092.543555)">Kosinusähnlichkeit sortiert Studiengänge.</text>
+   </g>
+   <g id="text_30">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #007f83" x="865.368187" y="1268.3153" transform="rotate(-0 865.368187 1268.3153)">RETRIEVAL IM AKTUELLEN CODE</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans'; fill: #203447" transform="translate(865.368187 1324.553761)">Zuerst Modulhandbücher, bei fehlendem</text>
+    <text style="font-size: 18px; font-family: 'DejaVu Sans'; fill: #203447" transform="translate(865.368187 1348.028293)">passenden Treffer ersatzweise Flyer.</text>
+    <text style="font-size: 18px; font-family: 'DejaVu Sans'; fill: #203447" transform="translate(865.368187 1374.072043)">Die zwei führenden Kandidaten lenken</text>
+    <text style="font-size: 18px; font-family: 'DejaVu Sans'; fill: #203447" transform="translate(865.368187 1396.628293)">die Suche und die nächste Frage.</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #536a78" x="865.368187" y="1485.885685" transform="rotate(-0 865.368187 1485.885685)">LLM-Frage und Ranking sind getrennte Schritte.</text>
+   </g>
+   <g id="text_33">
+    <text style="font-weight: 700; font-size: 18px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #007f83" x="1628.227195" y="389.132791" transform="rotate(-0 1628.227195 389.132791)">03</text>
+   </g>
+   <g id="text_34">
+    <text style="font-weight: 700; font-size: 26px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #112942" x="1704.513096" y="392.393333" transform="rotate(-0 1704.513096 392.393333)">PROFIL &amp; ERGEBNIS</text>
+   </g>
+   <g id="text_35">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #007f83" x="1628.227195" y="475.25605" transform="rotate(-0 1628.227195 475.25605)">ZENTRIERUNG DER MODULVEKTOREN</text>
+   </g>
+   <g id="text_36">
+    <text style="font-weight: 700; font-size: 24px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #112942" x="1663.986211" y="558.237527" transform="rotate(-0 1663.986211 558.237527)">v′ = norm(v − μ)</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans'; fill: #203447" transform="translate(1628.227195 660.319918)">μ ist der Mittelwert aller Modulvektoren.</text>
+    <text style="font-size: 18px; font-family: 'DejaVu Sans'; fill: #203447" transform="translate(1628.227195 684.619918)">Das soll allgemeine Anteile reduzieren; die</text>
+    <text style="font-size: 18px; font-family: 'DejaVu Sans'; fill: #203447" transform="translate(1628.227195 708.919918)">Wirkung wurde noch nicht verglichen.</text>
+   </g>
+   <g id="text_38">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #007f83" x="1628.227195" y="827.165569" transform="rotate(-0 1628.227195 827.165569)">POSITIVES UND NEGATIVES FEEDBACK</text>
+   </g>
+   <g id="text_39">
+    <text style="font-weight: 700; font-size: 23px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #112942" x="1663.986211" y="909.197201" transform="rotate(-0 1663.986211 909.197201)">p = norm(μ⁺ − 0,5 · μ⁻)</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans'; fill: #203447" transform="translate(1628.227195 1020.648325)">Antworten bilden ein Interessenprofil.</text>
+    <text style="font-size: 18px; font-family: 'DejaVu Sans'; fill: #203447" transform="translate(1628.227195 1044.948325)">Negation wird regelbasiert erkannt;</text>
+    <text style="font-size: 18px; font-family: 'DejaVu Sans'; fill: #203447" transform="translate(1628.227195 1069.248325)">Fehlinterpretationen sind möglich.</text>
+   </g>
+   <g id="text_41">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #007f83" x="1628.227195" y="1183.831314" transform="rotate(-0 1628.227195 1183.831314)">STATUS &amp; NÄCHSTE SCHRITTE</text>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 17px; font-family: 'DejaVu Sans'; fill: #203447" transform="translate(1628.227195 1235.22092)">•  Prototyp: offene und fünfstufige Antworten</text>
+    <text style="font-size: 17px; font-family: 'DejaVu Sans'; fill: #203447" transform="translate(1628.227195 1259.473811)">•  Ähnlichkeitswerte ≠ Eignungswahrscheinlichkeit</text>
+    <text style="font-size: 17px; font-family: 'DejaVu Sans'; fill: #203447" transform="translate(1628.227195 1281.12092)">•  2 Tests bestanden; 3 Tests veraltet / fehlgeschlagen</text>
+    <text style="font-size: 17px; font-family: 'DejaVu Sans'; fill: #203447" transform="translate(1628.227195 1304.07092)">•  Offen: Vergleich ohne Zentrierung,</text>
+    <text style="font-size: 17px; font-family: 'DejaVu Sans'; fill: #203447" transform="translate(1628.227195 1327.02092)">   fachliche Bewertung und Nutzendenstudie</text>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #536a78" x="83.437704" y="1617.594455" transform="rotate(-0 83.437704 1617.594455)">CODESTAND: LUAN · 187ecda   |   ENTWURF · 06.12.2026   |   Studienorientierung, keine Eignungsdiagnose</text>
+   </g>
+   <g id="text_44">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #536a78" x="1370.76228" y="1617.73508" transform="rotate(-0 1370.76228 1617.73508)">Reimers &amp; Gurevych (2019): Sentence-BERT  ·  Lewis et al. (2020): RAG</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g clip-path="url(#p101122b98f)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAPEAAADxCAYAAAAay1EJAAAFg0lEQVR4nO3dW67bxhJA0aMg85+yPAGBjNkpd295rd8LUY+cDQKuW+zX+/1+/wBZ/+z+AMAaEUOciCFOxBAnYogTMcSJGOJEDHEihjgRQ5yIIU7EECdiiBMxxP278uLX6/V/fY7trjYyV77n003Pqd92ZfP06jOt/H6l32jqu6xwJ4Y4EUOciCFOxBAnYogTMcQtjZiunPYQzdrIZup9n46J7v73les+/R1Wrrvju0w14U4McSKGOBFDnIghTsQQJ2KIGxsxXTlx3LPDyrbMxG+4sqEztQV2ZeW6T1974uaeOzHEiRjiRAxxIoY4EUOciCFOxBC3ZU78TVZmq6etvO2Yu97ZMfufWhGdWlN0J4Y4EUOciCFOxBAnYogTMcQZMQ2bOoTs6Xte2fUkx6vr7lj9m1oR9bRL4CMRQ5yIIU7EECdiiBMxxG0ZMX3TUynvTI17nr7nynV3bEdN/a3sGMPZYgI+EjHEiRjiRAxxIoY4EUOciCFubE584ulxT63M906bie94kuOUlSeNrlx34j1XuBNDnIghTsQQJ2KIEzHEiRjilkZMp41PdjjxILEdo5UrK+t7K9fdYcd3cSeGOBFDnIghTsQQJ2KIEzHELY2Ypg4LmxgdTL3nrjHHaVtDpx0Ot+K0ba077sQQJ2KIEzHEiRjiRAxxIoa4LQeq3Zn4Z/ypraCV0VXtoXVP33Nqi+nOxPhv5btMjSPdiSFOxBAnYogTMcSJGOJEDHEihrgj58QTT2ucmslOzQ13zJB3zXOvrPxGE0+e3LFGe8edGOJEDHEihjgRQ5yIIU7EEDc2Ypp6wuHKuOfpe9bGPU9/o6nxya51zdNMrSm6E0OciCFOxBAnYogTMcSJGOLGRkynjQ2mxkQrdhxCtmMja8qJG2RXPO0S+EjEECdiiBMxxIkY4kQMcSKGuCOfdjlhak1x12x1Yi3w7po75toTr7t77a6/lafciSFOxBAnYogTMcSJGOJEDHGv99C/e+9Y5zrxyYg7VvRqq3QTB59NvecdB6oBv03EECdiiBMxxIkY4kQMcUtbTKc9/fDKyrbRlNKG04lqYyIHqgEfiRjiRAxxIoY4EUOciCFOxBA3top4+aYbTiices9dpy2etr534nWfOvEEzSvuxBAnYogTMcSJGOJEDHEihrgtq4g71gKn/ul/18rlxNjr7nUnjtr+tF0H6F1xJ4Y4EUOciCFOxBAnYogTMcQtjZiejhxOO5jr52fuuzx97cq45+nnWXltaUz083Pek0ZXuBNDnIghTsQQJ2KIEzHEiRjixraYpkw9IO60kdiOraup8dOKqc+7gwPVgI9EDHEihjgRQ5yIIU7EECdiiFs6UO20Od2JM8UdK4NXdhx8tuu7THzeE///Bu7EECdiiBMxxIkY4kQMcSKGuKURE991kNjUEzaZ5U4McSKGOBFDnIghTsQQJ2KIyz3tcsqOrZaV15UOs9t16FyJp13CX0zEECdiiBMxxIkY4kQMcSKGuKU58ZXT1tamZopT63vfNM/d5bTPNPU36E4McSKGOBFDnIghTsQQJ2KIGxsxXTnxsLCn1135LjtGNjtGVyeq/Q1ecSeGOBFDnIghTsQQJ2KIEzHEbRkx1Zw4RjptpPNN36XGnRjiRAxxIoY4EUOciCFOxBAnYogzJ/4PTlzfm1iPnHpyJ7PciSFOxBAnYogTMcSJGOJEDHFbRky1UcWOQ8juxj1T1336nldO/O994md6yp0Y4kQMcSKGOBFDnIghTsQQNzZi+qYnGK6MI0475G1l/DQ1uppy4mea4E4McSKGOBFDnIghTsQQJ2KIe72/aZ0D/kLuxBAnYogTMcSJGOJEDHEihjgRQ5yIIU7EECdiiBMxxIkY4kQMcSKGuF+SoksbWaGXrgAAAABJRU5ErkJggg==" id="image0146656527" transform="scale(1 -1) translate(0 -173.52)" x="2143.44" y="-72.4176" width="173.52" height="173.52"/>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p4166aaa00f">
+   <rect x="0" y="0" width="2383.9344" height="1683.7776"/>
+  </clipPath>
+  <clipPath id="p101122b98f">
+   <rect x="2143.456085" y="72.402437" width="173.429093" height="173.429093"/>
+  </clipPath>
+ </defs>
+</svg>

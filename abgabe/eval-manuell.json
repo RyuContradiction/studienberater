@@ -1,0 +1,79 @@
+{
+  "hinweis": "Selbst formulierte, nicht unabhängig annotierte Einzelfälle; keine repräsentative Qualitätsmessung.",
+  "datenbank": "hsd_manuell_flyer_v1",
+  "limit_verschiedene_flyer": 3,
+  "ergebnisse": [
+    {
+      "frage": "Ich möchte Gebäude entwerfen und mich mit Innenräumen beschäftigen.",
+      "erwartet": "HSD_Studiengangflyer_baaia.pdf",
+      "quellen": [
+        "HSD_Studiengangflyer_baaia.pdf",
+        "HSD_Studiengangflyer_bmi.pdf",
+        "HSD_Studiengangflyer_bmt.pdf"
+      ],
+      "treffer": true
+    },
+    {
+      "frage": "Ich möchte Betriebswirtschaft und die Führung von Unternehmen kennenlernen.",
+      "erwartet": "HSD_Studiengangflyer_bba.pdf",
+      "quellen": [
+        "HSD_Studiengangflyer_bba.pdf",
+        "HSD_Studiengangflyer_bmi.pdf",
+        "HSD_Studiengangflyer_bmt.pdf"
+      ],
+      "treffer": true
+    },
+    {
+      "frage": "Ich möchte Software für digitale Medien programmieren und gestalten.",
+      "erwartet": "HSD_Studiengangflyer_bmi.pdf",
+      "quellen": [
+        "HSD_Studiengangflyer_bmt.pdf",
+        "HSD_Studiengangflyer_bmi.pdf",
+        "HSD_Studiengangflyer_daisy.pdf"
+      ],
+      "treffer": true
+    },
+    {
+      "frage": "Mich interessieren die technischen Grundlagen von Bild, Ton und Medienproduktion.",
+      "erwartet": "HSD_Studiengangflyer_bmt.pdf",
+      "quellen": [
+        "HSD_Studiengangflyer_bmt.pdf",
+        "HSD_Studiengangflyer_btub.pdf",
+        "HSD_Studiengangflyer_bmi.pdf"
+      ],
+      "treffer": true
+    },
+    {
+      "frage": "Ich interessiere mich für die Verbindung von Musik, Tontechnik und Bildproduktion.",
+      "erwartet": "HSD_Studiengangflyer_btub.pdf",
+      "quellen": [
+        "HSD_Studiengangflyer_btub.pdf",
+        "HSD_Studiengangflyer_bmt.pdf",
+        "HSD_Studiengangflyer_bmi.pdf"
+      ],
+      "treffer": true
+    },
+    {
+      "frage": "Ich möchte Daten auswerten und künstliche Intelligenz anwenden.",
+      "erwartet": "HSD_Studiengangflyer_daisy.pdf",
+      "quellen": [
+        "HSD_Studiengangflyer_daisy.pdf",
+        "HSD_Studiengangflyer_beit.pdf",
+        "HSD_Studiengangflyer_bmi.pdf"
+      ],
+      "treffer": true
+    },
+    {
+      "frage": "Ich interessiere mich für elektrische Schaltungen und Automatisierung.",
+      "erwartet": "HSD_Studiengangflyer_beit.pdf",
+      "quellen": [
+        "HSD_Studiengangflyer_beit.pdf",
+        "HSD_Studiengangflyer_daisy.pdf",
+        "HSD_Studiengangflyer_bmi.pdf"
+      ],
+      "treffer": true
+    }
+  ],
+  "treffer": 7,
+  "anzahl": 7
+}
